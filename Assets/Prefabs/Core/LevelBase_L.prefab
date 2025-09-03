@@ -11189,9 +11189,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 875414a1b09145a46981ca8ec50e25b7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coin: 500
-  titleText: {fileID: 5765319950773294752}
+  coinText: {fileID: 0}
   priceText: {fileID: 8402512621777130621}
+  inappIndex: 0
 --- !u!1 &1042240732924231601
 GameObject:
   m_ObjectHideFlags: 0
@@ -12178,9 +12178,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 875414a1b09145a46981ca8ec50e25b7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coin: 250
-  titleText: {fileID: 6668627245361771813}
+  coinText: {fileID: 0}
   priceText: {fileID: 7411118873422443423}
+  inappIndex: 0
 --- !u!1 &1298196583940726605
 GameObject:
   m_ObjectHideFlags: 0
@@ -12463,9 +12463,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 875414a1b09145a46981ca8ec50e25b7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coin: 80000
-  titleText: {fileID: 5397972870291891674}
+  coinText: {fileID: 0}
   priceText: {fileID: 1562599397592310732}
+  inappIndex: 0
 --- !u!1 &1540467710737180672
 GameObject:
   m_ObjectHideFlags: 0
@@ -13881,9 +13881,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 875414a1b09145a46981ca8ec50e25b7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coin: 14000
-  titleText: {fileID: 8879391679159900503}
+  coinText: {fileID: 0}
   priceText: {fileID: 7117884363162168109}
+  inappIndex: 0
 --- !u!1 &2087140151371215095
 GameObject:
   m_ObjectHideFlags: 0
@@ -14620,9 +14620,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 875414a1b09145a46981ca8ec50e25b7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coin: 5000
-  titleText: {fileID: 5656805190768964798}
+  coinText: {fileID: 0}
   priceText: {fileID: 4050375576879633410}
+  inappIndex: 0
 --- !u!1 &2331369171456545618
 GameObject:
   m_ObjectHideFlags: 0
@@ -15351,9 +15351,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 875414a1b09145a46981ca8ec50e25b7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coin: 250
-  titleText: {fileID: 8756989510148627704}
+  coinText: {fileID: 0}
   priceText: {fileID: 3104397519997928775}
+  inappIndex: 0
 --- !u!1 &2410062657101530047
 GameObject:
   m_ObjectHideFlags: 0
@@ -17851,9 +17851,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 875414a1b09145a46981ca8ec50e25b7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coin: 250
-  titleText: {fileID: 332670558320348260}
+  coinText: {fileID: 0}
   priceText: {fileID: 1775725182470511719}
+  inappIndex: 0
 --- !u!1 &3510437675682973921
 GameObject:
   m_ObjectHideFlags: 0
@@ -18517,9 +18517,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 875414a1b09145a46981ca8ec50e25b7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coin: 250
-  titleText: {fileID: 2136192554210340743}
+  coinText: {fileID: 0}
   priceText: {fileID: 7812275501035149938}
+  inappIndex: 0
 --- !u!1 &3805009896437793096
 GameObject:
   m_ObjectHideFlags: 0
@@ -19022,9 +19022,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 875414a1b09145a46981ca8ec50e25b7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coin: 250
-  titleText: {fileID: 2511523142561327885}
+  coinText: {fileID: 0}
   priceText: {fileID: 8657220334876649636}
+  inappIndex: 0
 --- !u!1 &3916575172746899073
 GameObject:
   m_ObjectHideFlags: 0
@@ -19727,9 +19727,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 875414a1b09145a46981ca8ec50e25b7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coin: 250
-  titleText: {fileID: 7456797733322346784}
+  coinText: {fileID: 0}
   priceText: {fileID: 3201322770403598142}
+  inappIndex: 0
 --- !u!1 &4193770300063722686
 GameObject:
   m_ObjectHideFlags: 0
@@ -20501,9 +20501,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 875414a1b09145a46981ca8ec50e25b7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coin: 1000
-  titleText: {fileID: 5381670731185769744}
+  coinText: {fileID: 0}
   priceText: {fileID: 6572632941649261705}
+  inappIndex: 0
 --- !u!1 &4488404718576700298
 GameObject:
   m_ObjectHideFlags: 0
@@ -20838,9 +20838,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 875414a1b09145a46981ca8ec50e25b7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coin: 30000
-  titleText: {fileID: 1376688169437193426}
+  coinText: {fileID: 0}
   priceText: {fileID: 5916777919622741564}
+  inappIndex: 0
 --- !u!1 &4643429321827649082
 GameObject:
   m_ObjectHideFlags: 0
@@ -21154,9 +21154,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 875414a1b09145a46981ca8ec50e25b7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coin: 3000
-  titleText: {fileID: 5122413092496420224}
+  coinText: {fileID: 0}
   priceText: {fileID: 9123814336829167820}
+  inappIndex: 0
 --- !u!1 &4765416310656484189
 GameObject:
   m_ObjectHideFlags: 0
@@ -22189,9 +22189,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 875414a1b09145a46981ca8ec50e25b7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coin: 250
-  titleText: {fileID: 8225180016847743611}
+  coinText: {fileID: 0}
   priceText: {fileID: 921069550929534888}
+  inappIndex: 0
 --- !u!1 &5227911049853961937
 GameObject:
   m_ObjectHideFlags: 0
@@ -23679,9 +23679,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 875414a1b09145a46981ca8ec50e25b7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coin: 39000
-  titleText: {fileID: 2778819501361887424}
+  coinText: {fileID: 0}
   priceText: {fileID: 8106138934193181009}
+  inappIndex: 0
 --- !u!1 &5540328368664434904
 GameObject:
   m_ObjectHideFlags: 0
@@ -24721,9 +24721,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 875414a1b09145a46981ca8ec50e25b7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coin: 250
-  titleText: {fileID: 3896527422552020325}
+  coinText: {fileID: 0}
   priceText: {fileID: 3149692680676525637}
+  inappIndex: 0
 --- !u!1 &5847564938003511001
 GameObject:
   m_ObjectHideFlags: 0
@@ -25156,9 +25156,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 875414a1b09145a46981ca8ec50e25b7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coin: 250
-  titleText: {fileID: 5248565979250399764}
+  coinText: {fileID: 0}
   priceText: {fileID: 3286121938505507676}
+  inappIndex: 0
 --- !u!1 &6073316941501971170
 GameObject:
   m_ObjectHideFlags: 0
@@ -26398,9 +26398,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 875414a1b09145a46981ca8ec50e25b7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coin: 18000
-  titleText: {fileID: 1907063447880289274}
+  coinText: {fileID: 0}
   priceText: {fileID: 8682812063595177612}
+  inappIndex: 0
 --- !u!1 &6248026325649847751
 GameObject:
   m_ObjectHideFlags: 0
@@ -26927,9 +26927,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 875414a1b09145a46981ca8ec50e25b7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coin: 250
-  titleText: {fileID: 668520634609535183}
+  coinText: {fileID: 0}
   priceText: {fileID: 7823632945563448111}
+  inappIndex: 0
 --- !u!1 &6434886827653987530
 GameObject:
   m_ObjectHideFlags: 0
@@ -27311,9 +27311,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 875414a1b09145a46981ca8ec50e25b7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coin: 250
-  titleText: {fileID: 7254948171709496194}
+  coinText: {fileID: 0}
   priceText: {fileID: 935639546840977508}
+  inappIndex: 0
 --- !u!1 &6629192206640722199
 GameObject:
   m_ObjectHideFlags: 0
@@ -28064,9 +28064,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 875414a1b09145a46981ca8ec50e25b7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coin: 6500
-  titleText: {fileID: 54708640820765492}
+  coinText: {fileID: 0}
   priceText: {fileID: 6910707291949898932}
+  inappIndex: 0
 --- !u!1 &6849161547883245141
 GameObject:
   m_ObjectHideFlags: 0
@@ -30905,9 +30905,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 875414a1b09145a46981ca8ec50e25b7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coin: 250
-  titleText: {fileID: 4725267934272359167}
+  coinText: {fileID: 0}
   priceText: {fileID: 4508696588880413286}
+  inappIndex: 0
 --- !u!1 &7531197645118155585
 GameObject:
   m_ObjectHideFlags: 0
@@ -31844,9 +31844,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 875414a1b09145a46981ca8ec50e25b7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coin: 250
-  titleText: {fileID: 8897927922965951477}
+  coinText: {fileID: 0}
   priceText: {fileID: 4547304038468867298}
+  inappIndex: 0
 --- !u!1 &7673953375064910038
 GameObject:
   m_ObjectHideFlags: 0
@@ -33914,9 +33914,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 875414a1b09145a46981ca8ec50e25b7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coin: 1500
-  titleText: {fileID: 3547939890394446431}
+  coinText: {fileID: 0}
   priceText: {fileID: 3583150349578089245}
+  inappIndex: 0
 --- !u!1 &8534226855326345247
 GameObject:
   m_ObjectHideFlags: 0
@@ -35347,9 +35347,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 875414a1b09145a46981ca8ec50e25b7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coin: 10000
-  titleText: {fileID: 2866343089333205063}
+  coinText: {fileID: 0}
   priceText: {fileID: 2291253219625773820}
+  inappIndex: 0
 --- !u!1 &8654027331613282583
 GameObject:
   m_ObjectHideFlags: 0
